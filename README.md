@@ -13,7 +13,6 @@ tomato_crawler/
 ├── gorgon.py         # 四神签名算法封装（GorgonSigner 类）
 ├── app.py            # 爬虫业务逻辑（search / detail / catalog / content）
 ├── requirements.txt  # 依赖
-├── index (2).php     # 原始 PHP 版本（参考）
 └── README.md
 ```
 
